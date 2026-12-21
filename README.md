@@ -22,6 +22,14 @@
 
 ## 🚀 About Me
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Kirti+Vishwakarma+%F0%9F%91%8B;Aspiring+GenAI+Engineer+%F0%9F%A4%96;Python+%E2%80%A2+LLMs+%E2%80%A2+RAG+%E2%80%A2+LangChain;Building+practical+AI+applications+%F0%9F%9A%80;Turning+messy+real-world+problems+into+clean+AI+pipelines+%E2%9C%A8" alt="About Me Typing Animation" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&pause=1200&color=8B949E&center=true&vCenter=true&width=700&lines=Currently+building%3A+Nestwell-Realty+%F0%9F%8F%A1;Currently+learning%3A+Advanced+RAG%2C+Agents+%26+LLM+Evaluation+%F0%9F%8C%B1;Passionate+about%3A+Retrieval-Augmented+Generation+%F0%9F%92%A1;Fun+fact%3A+Great+AI+is+as+much+about+retrieval+as+reasoning+%E2%9A%A1" alt="About Me Details Animation" />
+</p>
+
 ```yaml
 name: Kirti Vishwakarma
 role: Aspiring GenAI Engineer
@@ -150,13 +158,8 @@ currently_learning: Advanced RAG, Multi-Agent Systems, LLM Evaluation
 
 ---
 
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kirti%20Vishwakarma&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Building%20Intelligent%20AI%20Systems&descAlignY=55&descSize=16" alt="Animated Wave Banner" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution animation" width="100%" />
 </p>
 
 ---
@@ -170,7 +173,7 @@ currently_learning: Advanced RAG, Multi-Agent Systems, LLM Evaluation
   <a href="https://www.linkedin.com/in/kirti-vishwakarma1/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:kirtivishwakarma@users.noreply.github.com">
+  <a href="mailto:kirtivishwakarma426@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
