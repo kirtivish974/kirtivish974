@@ -60,7 +60,7 @@ class AIEngineer:
 
 </td>
 <td width="38%" align="center" valign="middle">
-  <!-- Save the SVG from step 2 as assets/neural-core.svg in your repo -->
+  <!-- Save the SVG as assets/neural-core.svg in your repo -->
   <img src="./assets/neural-core.svg" width="100%" alt="Animated AI Neural Core" />
   <br/>
   <sub><code>SYSTEM_STATUS: ONLINE</code> • <code>MODE: AGENTIC</code></sub>
@@ -239,9 +239,6 @@ Linear Regression project exploring customer spending patterns and e-commerce be
 
 # ◈ GITHUB COMMAND CENTER
 
-<!-- GitHub Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=kirtivish974&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub Trophies" />
-
 <br/><br/>
 
 <!-- Stats & Top Languages -->
@@ -255,8 +252,8 @@ Linear Regression project exploring customer spending patterns and e-commerce be
 
 <br/><br/>
 
-<!-- Contribution Activity Graph -->
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kirtivish974&bg_color=0d1117&color=00d4ff&line=7b61ff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<!-- Profile Summary Card (Replaces broken activity-graph) -->
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kirtivish974&theme=tokyonight" alt="GitHub Profile Summary" />
 
 </div>
 
