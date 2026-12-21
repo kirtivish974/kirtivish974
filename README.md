@@ -129,28 +129,6 @@ currently_learning: Advanced RAG, Multi-Agent Systems, LLM Evaluation
 
 ---
 
-## ✨ Animated AI Banner
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:58A6FF&height=180&section=header&text=Kirti%20Vishwakarma&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=GenAI%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG%20%E2%80%A2%20LangChain&descAlignY=68&descSize=18" alt="Animated AI Banner" width="100%" />
-</p>
-
-### 🎞️ Animated Tech Marquee
-
-<p align="center">
-  <a href="https://github.com/kirtivish974">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=800&color=8A2BE2&center=true&vCenter=true&width=700&lines=Python+%7C+LangChain+%7C+LLMs+%7C+RAG;Vector+DBs+%7C+Embeddings+%7C+Prompt+Engineering;Transformers+%7C+OpenAI+%7C+Hugging+Face;Multi-Agent+Systems+%7C+Agentic+Workflows;Data+Science+%7C+ML+%7C+Deep+Learning" alt="Tech Marquee" />
-  </a>
-</p>
-
-### 🔮 Animated Coding / AI GIF
-
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" width="420" />
-</p>
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -172,6 +150,17 @@ currently_learning: Advanced RAG, Multi-Agent Systems, LLM Evaluation
 
 ---
 
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kirti%20Vishwakarma&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Building%20Intelligent%20AI%20Systems&descAlignY=55&descSize=16" alt="Animated Wave Banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution animation" width="100%" />
+</p>
+
+---
+
 ## 🤝 Let's Connect
 
 <p align="center">
@@ -181,7 +170,7 @@ currently_learning: Advanced RAG, Multi-Agent Systems, LLM Evaluation
   <a href="https://www.linkedin.com/in/kirti-vishwakarma1/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:kirtivishwakarma426@gmail.com">
+  <a href="mailto:kirtivishwakarma@users.noreply.github.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
